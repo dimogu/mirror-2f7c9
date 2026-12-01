@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T17:27:22.412465+08:00",
+  "updated": "2026-12-01T17:38:13.619450+08:00",
   "fresh_days": 7,
   "list_items": 200,
   "fresh_items": 33,
@@ -8,9 +8,9 @@
   "purged": 0,
   "blocked_total": 34400,
   "blocked_reasons": {
+    "keyword:video_anime_music": 139,
     "keyword:adult": 230,
     "bad_url": 15,
-    "keyword:video_anime_music": 139,
     "keyword:official": 80,
     "type:3": 6,
     "domain:qq.com": 15,
@@ -20,26 +20,26 @@
     "keyword:adult_ambiguous": 2,
     "keyword:custom": 3,
     "type:2": 1,
-    "type:4": 1,
-    "type:1": 3,
     "group:正版": 19,
     "domain:kuwo.cn": 1,
     "domain:powenwu": 1,
-    "keyword:live": 1
+    "keyword:live": 1,
+    "type:4": 1,
+    "type:1": 3
   },
-  "library_total": 531,
+  "library_total": 535,
   "state_keep_days": 3,
-  "pruned": 706,
-  "retired": 351,
-  "alive": 467,
+  "pruned": 702,
+  "retired": 347,
+  "alive": 468,
   "stale": 0,
-  "search_verified": 179,
-  "search_skipped": 288,
-  "search_failed_kept": 64,
-  "waf_kept": 70,
-  "output": 467,
+  "search_verified": 177,
+  "search_skipped": 291,
+  "search_failed_kept": 67,
+  "waf_kept": 73,
+  "output": 468,
   "by_board": {
-    "shuyuans": 463,
-    "shuyuan": 4
+    "shuyuans": 462,
+    "shuyuan": 6
   }
 }
