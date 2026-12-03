@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-03T22:38:39.554911+08:00",
+  "updated": "2026-12-04T05:40:50.774523+08:00",
   "fresh_days": 7,
   "list_items": 200,
   "fresh_items": 33,
   "downloaded_sources": 1622,
   "blocked": 644,
-  "purged": 6,
-  "blocked_total": 36805,
+  "purged": 0,
+  "blocked_total": 37449,
   "blocked_reasons": {
     "login_required:field": 240,
     "keyword:adult": 186,
@@ -29,19 +29,19 @@
     "type:4": 1,
     "type:1": 1
   },
-  "library_total": 473,
+  "library_total": 474,
   "state_keep_days": 3,
-  "pruned": 290,
-  "retired": 290,
-  "alive": 404,
-  "stale": 15,
-  "search_verified": 165,
-  "search_skipped": 239,
-  "search_failed_kept": 54,
-  "waf_kept": 64,
-  "output": 404,
+  "pruned": 289,
+  "retired": 289,
+  "alive": 405,
+  "stale": 14,
+  "search_verified": 162,
+  "search_skipped": 243,
+  "search_failed_kept": 55,
+  "waf_kept": 65,
+  "output": 405,
   "by_board": {
-    "shuyuans": 398,
-    "shuyuan": 6
+    "shuyuans": 400,
+    "shuyuan": 5
   }
 }
