@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T09:57:18.530302+08:00",
+  "updated": "2026-12-07T10:07:26.470281+08:00",
   "fresh_days": 7,
   "list_items": 200,
   "fresh_items": 50,
@@ -9,11 +9,11 @@
   "blocked_total": 39569,
   "blocked_reasons": {
     "login_required:field": 161,
+    "keyword:video_anime_music": 53,
     "bad_url": 7,
     "keyword:official": 21,
     "keyword:adult_ambiguous": 8,
     "captcha_verification:challenge": 7,
-    "keyword:video_anime_music": 53,
     "type:3": 9,
     "missing_rule:ruleContent": 2,
     "type:2": 3,
@@ -31,13 +31,13 @@
   "retired": 254,
   "alive": 431,
   "stale": 19,
-  "search_verified": 167,
-  "search_skipped": 264,
+  "search_verified": 165,
+  "search_skipped": 266,
   "search_failed_kept": 66,
-  "waf_kept": 74,
+  "waf_kept": 78,
   "output": 431,
   "by_board": {
-    "shuyuans": 418,
-    "shuyuan": 13
+    "shuyuan": 13,
+    "shuyuans": 418
   }
 }
