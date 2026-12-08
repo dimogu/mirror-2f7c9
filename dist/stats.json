@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T14:48:01.614402+08:00",
+  "updated": "2026-12-08T14:58:37.785348+08:00",
   "fresh_days": 7,
   "list_items": 200,
   "fresh_items": 80,
@@ -25,19 +25,19 @@
     "missing_rule:ruleSearch": 3,
     "keyword:custom": 3
   },
-  "library_total": 525,
+  "library_total": 523,
   "state_keep_days": 3,
-  "pruned": 258,
-  "retired": 257,
-  "alive": 442,
-  "stale": 14,
-  "search_verified": 174,
-  "search_skipped": 268,
-  "search_failed_kept": 69,
-  "waf_kept": 72,
-  "output": 442,
+  "pruned": 260,
+  "retired": 259,
+  "alive": 450,
+  "stale": 7,
+  "search_verified": 176,
+  "search_skipped": 274,
+  "search_failed_kept": 66,
+  "waf_kept": 75,
+  "output": 450,
   "by_board": {
-    "shuyuans": 418,
-    "shuyuan": 24
+    "shuyuans": 427,
+    "shuyuan": 23
   }
 }
