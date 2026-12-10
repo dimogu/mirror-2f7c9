@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T16:55:40.552492+08:00",
+  "updated": "2026-12-10T17:09:52.651413+08:00",
   "fresh_days": 7,
   "list_items": 300,
   "fresh_items": 127,
@@ -27,19 +27,19 @@
     "domain:manhua": 1,
     "domain:yushuwu": 1
   },
-  "library_total": 594,
+  "library_total": 592,
   "state_keep_days": 3,
-  "pruned": 380,
-  "retired": 380,
+  "pruned": 382,
+  "retired": 382,
   "alive": 511,
   "stale": 10,
-  "search_verified": 194,
-  "search_skipped": 317,
-  "search_failed_kept": 73,
-  "waf_kept": 93,
+  "search_verified": 195,
+  "search_skipped": 316,
+  "search_failed_kept": 71,
+  "waf_kept": 88,
   "output": 511,
   "by_board": {
-    "shuyuans": 470,
-    "shuyuan": 41
+    "shuyuans": 469,
+    "shuyuan": 42
   }
 }
